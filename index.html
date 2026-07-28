@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garantia de Qualidade e Testes de Software</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Premium Mantido Intacto -->
+    <header class="main-header">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <span class="badge">QA & Engenharia de Software</span>
+            <h1>Garantia de Qualidade e Testes</h1>
+            <p>Construindo aplicações robustas através da validação contínua.</p>
+            <div class="scroll-indicator">
+                <span>Explore o Conteúdo</span>
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal - Minimalista com Conteúdo Real -->
+    <main class="main-content">
+        
+        <!-- Bloco 1: Conceito e Importância -->
+        <div class="info-row">
+            <section class="info-block">
+                <h2>O que é um Teste de Software?</h2>
+                <div class="text-input-space">
+                    <p>É o processo de avaliar e verificar se um produto de software funciona exatamente como deveria. O objetivo principal é identificar bugs, lacunas ou requisitos ausentes antes do lançamento, dividindo-se em <strong>Verificação</strong> (o produto cumpre as especificações?) e <strong>Validação</strong> (o produto atende às necessidades do cliente?).</p>
+                </div>
+            </section>
+
+            <section class="info-block">
+                <h2>Qual a importância de testar?</h2>
+                <div class="text-input-space">
+                    <p>Testar previne falhas críticas em produção, onde o custo de correção pode ser até 100 vezes maior do que na fase de design. Além da economia financeira expressiva, os testes protegem a reputação da marca, blindam a segurança dos dados dos usuários e asseguram uma experiência fluida e confiável.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bloco 2: Sistemas que Falharam -->
+        <section class="section-wrapper">
+            <div class="section-title-area">
+                <h2>Falhas Críticas na Implantação</h2>
+                <p>Casos históricos reais onde a ausência ou falha nos testes gerou impactos catastróficos.</p>
+            </div>
+            
+            <div class="failures-grid">
+                <article class="failure-card">
+                    <span class="card-meta">Caso 01 • Engenharia</span>
+                    <h3>Foguete Ariane 5 (1996)</h3>
+                    <div class="card-edit-space">
+                        <p>O foguete se autodestruiu 37 segundos após o lançamento devido a um erro de software. Um número decimal de 64 bits foi convertido incorretamente para um inteiro de 16 bits sem tratamento de exceção, gerando um prejuízo de $370 milhões.</p>
+                    </div>
+                </article>
+
+                <article class="failure-card">
+                    <span class="card-meta">Caso 02 • Finanças</span>
+                    <h3>Knight Capital Group (2012)</h3>
+                    <div class="card-edit-space">
+                        <p>Ao atualizar seus servidores, um código de teste antigo e obsoleto foi deixado ativo acidentalmente em produção. O sistema entrou em loop, comprando e vendendo ações erradas freneticamente, causando um prejuízo de $440 milhões em apenas 45 minutos.</p>
+                    </div>
+                </article>
+
+                <article class="failure-card">
+                    <span class="card-meta">Caso 03 • Integração</span>
+                    <h3>Mars Climate Orbiter (1999)</h3>
+                    <div class="card-edit-space">
+                        <p>A sonda espacial da NASA se perdeu completamente porque uma equipe de desenvolvimento utilizou o sistema métrico (Newtons) enquanto outra utilizou o sistema imperial (Libras) no software de navegação. Uma falha grave de testes de integração.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Bloco 3: Tipos de Testes (Flip Cards) -->
+        <section class="section-wrapper">
+            <div class="section-title-area">
+                <h2>Arquitetura de Testes</h2>
+                <p>Passe o mouse sobre os cards para ver o foco de cada abordagem técnica.</p>
+            </div>
+            
+            <div class="flip-grid">
+                <!-- Card 1 -->
+                <div class="clean-flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <h3>Testes Unitários</h3>
+                        </div>
+                        <div class="flip-back">
+                            <p>Isolam e testam a menor unidade lógica do código-fonte (como funções, classes e métodos individuais) de forma ultraveloz.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="clean-flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <h3>Integração</h3>
+                        </div>
+                        <div class="flip-back">
+                            <p>Avaliam se diferentes módulos, componentes, bancos de dados e APIs externas conversam entre si perfeitamente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="clean-flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <h3>Funcionais (E2E)</h3>
+                        </div>
+                        <div class="flip-back">
+                            <p>Testam o fluxo completo de ponta a ponta na perspectiva do usuário final, simulando cliques, cadastros e navegação real.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="clean-flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <h3>Regressão</h3>
+                        </div>
+                        <div class="flip-back">
+                            <p>Consistem em reexecutar testes anteriores para garantir que novas atualizações ou correções de bugs não quebraram partes que já funcionavam.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloco 4: Quiz Interativo Avançado -->
+        <section class="quiz-section-clean">
+            <div class="quiz-header">
+                <h2>Desafio de Conhecimento</h2>
+                <div class="quiz-progress-bar"><div class="progress-fill" id="progress"></div></div>
+            </div>
+
+            <form id="quiz-form">
+                <!-- Pergunta 1 -->
+                <div class="quiz-question-step active" data-step="0">
+                    <span class="q-number">Questão 1 de 4</span>
+                    <p class="question-text">Qual a principal diferença entre verificação e validação nos testes?</p>
+                    <div class="options-wrapper">
+                        <label class="option-row">
+                            <input type="radio" name="q1" value="a">
+                            <span>Verificação é feita pelos desenvolvedores e validação exclusivamente pelos clientes finais.</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q1" value="b">
+                            <span>Verificação avalia se o produto cumpre os requisitos técnicos; validação checa se ele atende ao negócio.</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q1" value="c">
+                            <span>Ambos os termos são sinônimos perfeitos e executam exatamente a mesma rotina de código.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="quiz-question-step" data-step="1">
+                    <span class="q-number">Questão 2 de 4</span>
+                    <p class="question-text">Que tipo de teste avalia a menor unidade de código de forma estritamente isolada?</p>
+                    <div class="options-wrapper">
+                        <label class="option-row">
+                            <input type="radio" name="q2" value="a">
+                            <span>Teste de Carga / Estresse</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q2" value="b">
+                            <span>Teste de Integração</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q2" value="c">
+                            <span>Teste Unitário</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="quiz-question-step" data-step="2">
+                    <span class="q-number">Questão 3 de 4</span>
+                    <p class="question-text">O que aconteceu no famoso caso da sonda Mars Climate Orbiter em 1999?</p>
+                    <div class="options-wrapper">
+                        <label class="option-row">
+                            <input type="radio" name="q3" value="a">
+                            <span>Uma falha de integração devido ao uso de diferentes sistemas de unidades (métrico e imperial).</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q3" value="b">
+                            <span>O servidor central sofreu um ataque hacker que corrompeu o sistema operacional.</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q3" value="c">
+                            <span>Um estouro de memória de 16 bits fez a nave desviar da rota planejada.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="quiz-question-step" data-step="3">
+                    <span class="q-number">Questão 4 de 4</span>
+                    <p class="question-text">Qual o propósito fundamental da execução de Testes de Regressão?</p>
+                    <div class="options-wrapper">
+                        <label class="option-row">
+                            <input type="radio" name="q4" value="a">
+                            <span>Testar a velocidade limite do banco de dados sob acessos simultâneos.</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q4" value="b">
+                            <span>Garantir que novos códigos ou correções não quebraram funcionalidades estáveis antigas.</span>
+                        </label>
+                        <label class="option-row">
+                            <input type="radio" name="q4" value="c">
+                            <span>Excluir linhas de códigos obsoletas automaticamente antes do deploy em produção.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Navegação do Quiz -->
+                <div class="quiz-controls">
+                    <button type="button" id="prev-btn" class="btn-quiz btn-secondary hidden">Anterior</button>
+                    <button type="button" id="next-btn" class="btn-quiz btn-primary">Próxima</button>
+                    <button type="submit" id="submit-btn" class="btn-quiz btn-submit hidden">Finalizar Desafio</button>
+                </div>
+            </form>
+
+            <div id="quiz-result" class="rich-result-box hidden">
+                <h3 id="result-title">Resultado</h3>
+                <p id="result-text"></p>
+                <button type="button" onclick="location.reload()" class="btn-quiz btn-restart">Tentar Novamente</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2026 - Hub Avançado de Qualidade de Software</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
